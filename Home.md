@@ -1,1 +1,1 @@
-Welcome to the three.js wiki!
+https://raw.githack.com/Mugen87/three.js/c8c34513c29be3b5102d130bf54a6d137da16e79/examples/index.html
