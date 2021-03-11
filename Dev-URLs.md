@@ -1,1 +1,0 @@
-https://raw.githack.com/Mugen87/three.js/bb09cd353c6515dfc7feac0ed381785d8d71c3ec/examples/index.html
