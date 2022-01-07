@@ -1,1 +1,2 @@
-https://raw.githack.com/Mugen87/three.js/f28d262e3d590d70970a9e06433158083e056336/examples/webxr_ar_lighting.html
+https://raw.githack.com/Mugen87/three.js/df42e40bfacec036c0dda7cb27bd7e3a09b7f74e/examples/webxr_ar_lighting.html
+
