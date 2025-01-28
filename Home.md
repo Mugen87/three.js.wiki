@@ -1,4 +1,4 @@
-https://rawcdn.githack.com/mrdoob/three.js/9bb76c2321b7ee94cc5bb25e844bcd36bf229c13/examples/webgpu_xr_cubes.html
+https://rawcdn.githack.com/mrdoob/three.js/8bffbec7b3bd9c7c145c0c27594af697eae8587d/examples/webgpu_xr_cubes.html
 
 https://raw.githack.com/mrdoob/three.js/dev/examples/index.html
 
