@@ -1,4 +1,4 @@
-https://rawcdn.githack.com/Mugen87/three.js/c406652ebdc0e33d091582847df9dfd95e350215/examples/webgpu_postprocessing_pixel.html
+https://jsfiddle.net/angd4ws8/
 
 
 https://raw.githack.com/mrdoob/three.js/dev/examples/index.html
