@@ -1,6 +1,6 @@
 https://jsfiddle.net/Lxupgbnd/
 
-https://rawcdn.githack.com/Mugen87/three.js/a5ef0163d39cb365f88247aa4a7fdbfa1e94509d/examples/webgpu_postprocessing_sss.html
+https://rawcdn.githack.com/mrdoob/three.js/2882df3981c20ac06b5c7d2d40195493f040fe5b/examples/webgl_geometry_minecraft.html
 
 https://raw.githack.com/mrdoob/three.js/dev/examples/index.html
 
