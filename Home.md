@@ -1,6 +1,6 @@
 https://jsfiddle.net/Lxupgbnd/
 
-https://rawcdn.githack.com/mrdoob/three.js/f22c30e14ece4ffc3f75a763f8f3a18ef7e3a38b/examples/webgpu_xr_native_layers.html
+https://rawcdn.githack.com/mrdoob/three.js/941d85d06010d7ed49b10e38235b688e219868be/examples/webgl_shaders_ocean.html
 
 https://raw.githack.com/mrdoob/three.js/dev/examples/index.html
 
