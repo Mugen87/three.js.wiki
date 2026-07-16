@@ -6,4 +6,4 @@ https://raw.githack.com/mrdoob/three.js/dev/examples/index.html
 
 https://raw.githack.com/mrdoob/three.js/dev/editor/index.html
 
-https://rawcdn.githack.com/Mugen87/three.js/a7311ab4dd580e1a423370f00f5f8876716e2d23/examples/webgl_shaders_ocean.html
+https://rawcdn.githack.com/Mugen87/three.js/aca3a7e34612e77427bdc978933ac44074e8147f/examples/webgl_shaders_ocean.html
