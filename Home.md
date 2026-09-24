@@ -10,4 +10,4 @@ https://rawcdn.githack.com/Mugen87/three.js/42f548014e2e2894702f74d14d98b2b374c9
 
 https://threejs.org/examples/webgpu_backdrop_area
 
-https://jsfiddle.net/yu38wmo9/1/
+https://jsfiddle.net/bksqadv1/
